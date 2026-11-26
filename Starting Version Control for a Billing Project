@@ -1,0 +1,5 @@
+# Step 1: Initialise Git with main as the first branch
+git init -b main
+
+# Step 2: Check repository status
+git status
