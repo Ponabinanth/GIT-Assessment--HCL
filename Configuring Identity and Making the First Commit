@@ -1,0 +1,11 @@
+# Step 1: Set Git username globally
+git config --global user.name "Arjun Kumar"
+
+# Step 2: Set Git email globally
+git config --global user.email "arjun@example.com"
+
+# Step 3: Stage both files
+git add index.html style.css
+
+# Step 4: Create the first commit
+git commit -m "Add initial landing page"
