@@ -1,0 +1,9 @@
+# Step 1: Connect local repository to GitHub
+git remote add origin git@github.com:karthik/library-app.git
+
+# Step 2: Push main branch and set upstream
+git push -u origin main
+
+# Step 3: Verify configured remotes
+git remote -v
+
