@@ -1,0 +1,9 @@
+# Step 1: Stage only the required files
+git add attendance.py report.py
+
+# Step 2: Commit the files
+git commit -m "Add attendance report"
+
+# Step 3: Check repository status
+git status
+
