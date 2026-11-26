@@ -1,0 +1,9 @@
+# Step 1: Clone repository into inventory folder
+git clone https://github.com/techsoft/inventory-system.git inventory
+
+# Step 2: Move into the folder
+cd inventory
+
+# Step 3: Display commit history
+git log --oneline
+
