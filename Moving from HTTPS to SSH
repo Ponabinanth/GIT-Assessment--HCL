@@ -1,0 +1,20 @@
+# Step 1: Generate an SSH key
+ssh-keygen -t ed25519 -C "rahul@example.com"
+
+# Step 2: Start SSH agent
+eval "$(ssh-agent -s)"
+
+# Step 3: Add private key to SSH agent
+ssh-add ~/.ssh/id_ed25519
+
+# Step 4: Display public key
+cat ~/.ssh/id_ed25519.pub
+
+# Step 5: Test SSH connection to GitHub
+ssh -T git@github.com
+
+# Step 6: Change remote URL from HTTPS to SSH
+git remote set-url origin git@github.com:rahul/payroll.git
+
+# Step 7: Verify remote URL
+git remote -v
