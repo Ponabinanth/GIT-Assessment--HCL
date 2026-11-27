@@ -1,0 +1,12 @@
+# Step 1: Download latest remote changes
+git fetch origin
+
+# Step 2: Review commits from remote main
+git log main..origin/main --oneline
+
+# Step 3: Merge remote changes into local main
+git merge origin/main
+
+# Step 4: Push combined changes
+git push origin main
+
