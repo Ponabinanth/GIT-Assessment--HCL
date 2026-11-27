@@ -1,0 +1,9 @@
+# Step 1: Stage the missing login.css file
+git add login.css
+
+# Step 2: Update the previous commit with the correct message
+git commit --amend -m "Add login page"
+
+# Step 3: Display commit history
+git log --oneline
+
