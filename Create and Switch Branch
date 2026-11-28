@@ -1,0 +1,8 @@
+# Step 1: Create and switch to a new branch
+git switch -c feature/search
+
+# Step 2: Check current branch
+git branch --show-current
+
+# Step 3: List all branches
+git branch
