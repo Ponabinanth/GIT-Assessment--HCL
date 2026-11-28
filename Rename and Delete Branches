@@ -1,0 +1,8 @@
+# Step 1: Rename branch
+git branch -m featur/login feature/login
+
+# Step 2: Delete local branch safely
+git branch -d feature/signup
+
+# Step 3: Delete remote branch
+git push origin --delete feature/signup
