@@ -1,0 +1,15 @@
+# Step 1: Start merging
+git merge feature/footer
+
+# Step 2: Check conflicted files
+git status
+
+# Step 3: Edit index.html manually
+# Final content:
+# <title>TechSoft Student Portal</title>
+
+# Step 4: Stage resolved file
+git add index.html
+
+# Step 5: Complete merge
+git commit -m "Resolve title merge conflict"
