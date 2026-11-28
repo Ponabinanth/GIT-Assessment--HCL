@@ -1,0 +1,8 @@
+# Step 1: Switch to main
+git switch main
+
+# Step 2: Merge with a merge commit
+git merge --no-ff -m "Merge feature/reports into main" feature/reports
+
+# Step 3: View commit history
+git log --oneline --graph
