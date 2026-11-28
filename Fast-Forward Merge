@@ -1,0 +1,8 @@
+# Step 1: Switch to main
+git switch main
+
+# Step 2: Merge using fast-forward only
+git merge --ff-only feature/search
+
+# Step 3: View commit history
+git log --oneline --graph
