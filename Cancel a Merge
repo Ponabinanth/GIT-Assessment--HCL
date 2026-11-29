@@ -1,0 +1,8 @@
+# Step 1: List conflicted files
+git diff --name-only --diff-filter=U
+
+# Step 2: Abort merge
+git merge --abort
+
+# Step 3: Check repository status
+git status
