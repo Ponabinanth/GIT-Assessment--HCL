@@ -1,0 +1,8 @@
+# Step 1: Fetch latest changes
+git fetch origin
+
+# Step 2: Merge latest main into feature/api
+git merge origin/main
+
+# Step 3: Push updated feature branch
+git push origin feature/api
