@@ -1,0 +1,12 @@
+# Step 1: Edit pricing.c manually
+# Final content:
+# #define DISCOUNT_RATE 15
+
+# Step 2: Stage resolved file
+git add pricing.c
+
+# Step 3: Continue rebase
+git rebase --continue
+
+# Step 4: Abort rebase (alternative)
+git rebase --abort
