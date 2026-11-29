@@ -1,0 +1,14 @@
+# Step 1: Switch to feature branch
+git switch feature/profile
+
+# Step 2: Rebase onto main
+git rebase main
+
+# Step 3: View commit history
+git log --oneline --graph
+
+# Step 4: Switch to main
+git switch main
+
+# Step 5: Fast-forward merge
+git merge --ff-only feature/profile
