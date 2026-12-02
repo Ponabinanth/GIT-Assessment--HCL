@@ -1,0 +1,33 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+# Editor and IDE directories
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment and secret files
+.env
+.env.*
+config.env
+*.pem
+*.key
+
+# Build outputs and caches
+build/
+dist/
+out/
+*.o
+*.exe
+__pycache__/
+*.pyc
+node_modules/
+
+# Logs
+*.log
+!audit.log
